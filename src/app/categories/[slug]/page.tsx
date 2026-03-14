@@ -3,6 +3,8 @@ import {useState, useEffect} from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {useParams} from "next/navigation";
+
+export const dynamic = 'force-dynamic'
 import {supabaseClient} from "@/lib/supabaseClient";
 import type {Category, ArticleWithRelations} from "@/types";
 

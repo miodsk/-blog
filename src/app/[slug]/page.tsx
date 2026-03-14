@@ -9,6 +9,8 @@ import {useAuth} from '@/context/AuthContext'
 import {Category} from '@/app/components'
 import type {ArticleWithRelations, Comment, Like, Bookmark} from '@/types'
 
+export const dynamic = 'force-dynamic'
+
 function formatDate(dateStr: string): string {
     return new Date(dateStr).toLocaleDateString('zh-CN', {
         year: 'numeric',
