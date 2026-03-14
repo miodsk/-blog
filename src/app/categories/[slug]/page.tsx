@@ -1,14 +1,12 @@
 'use client'
-import {useState, useEffect} from "react";
+import {useState, useEffect, Suspense} from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {useParams} from "next/navigation";
-
-export const dynamic = 'force-dynamic'
 import {supabaseClient} from "@/lib/supabaseClient";
 import type {Category, ArticleWithRelations} from "@/types";
 
-export default function Page() {
+function CategoryContent() {
     const {slug} = useParams() as { slug: string };
     const [category, setCategory] = useState<Category | null>(null);
     const [articles, setArticles] = useState<ArticleWithRelations[]>([]);
@@ -119,5 +117,17 @@ export default function Page() {
                 </div>
             )}
         </section>
+    );
+}
+
+export default function Page() {
+    return (
+        <Suspense fallback={
+            <div className="min-h-screen flex items-center justify-center">
+                <i className="ri-loader-4-line animate-spin text-3xl text-zinc-500"></i>
+            </div>
+        }>
+            <CategoryContent/>
+        </Suspense>
     );
 }

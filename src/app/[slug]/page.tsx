@@ -1,6 +1,6 @@
 'use client'
 
-import {useState, useEffect, useCallback} from 'react'
+import {useState, useEffect, useCallback, Suspense} from 'react'
 import {useParams} from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -8,8 +8,6 @@ import {supabaseClient} from '@/lib/supabaseClient'
 import {useAuth} from '@/context/AuthContext'
 import {Category} from '@/app/components'
 import type {ArticleWithRelations, Comment, Like, Bookmark} from '@/types'
-
-export const dynamic = 'force-dynamic'
 
 function formatDate(dateStr: string): string {
     return new Date(dateStr).toLocaleDateString('zh-CN', {
@@ -19,7 +17,7 @@ function formatDate(dateStr: string): string {
     })
 }
 
-export default function Page() {
+function ArticleContent() {
     const params = useParams()
     const slug = params.slug as string
     const {user, profile} = useAuth()
@@ -361,5 +359,17 @@ export default function Page() {
                 </div>
             </section>
         </div>
+    )
+}
+
+export default function Page() {
+    return (
+        <Suspense fallback={
+            <div className="min-h-screen flex items-center justify-center">
+                <i className="ri-loader-4-line animate-spin text-3xl text-zinc-500"></i>
+            </div>
+        }>
+            <ArticleContent/>
+        </Suspense>
     )
 }

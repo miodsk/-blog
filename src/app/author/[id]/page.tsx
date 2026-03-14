@@ -1,15 +1,13 @@
 'use client'
 
-import {useState, useEffect} from 'react'
+import {useState, useEffect, Suspense} from 'react'
 import {useParams} from 'next/navigation'
 import Image from 'next/image'
-
-export const dynamic = 'force-dynamic'
 import Link from 'next/link'
 import {supabaseClient} from '@/lib/supabaseClient'
 import type {Profile, ArticleWithRelations} from '@/types'
 
-export default function Page() {
+function AuthorContent() {
     const params = useParams()
     const id = params.id as string
 
@@ -153,5 +151,17 @@ export default function Page() {
                 </div>
             </section>
         </div>
+    )
+}
+
+export default function Page() {
+    return (
+        <Suspense fallback={
+            <div className="min-h-screen flex items-center justify-center">
+                <i className="ri-loader-4-line animate-spin text-3xl text-zinc-500"></i>
+            </div>
+        }>
+            <AuthorContent/>
+        </Suspense>
     )
 }
