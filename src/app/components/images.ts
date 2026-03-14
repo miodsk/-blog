@@ -1,0 +1,5 @@
+export const defaultAvatar = '/images/category/culture.avif'
+export const defaultArticle = '/images/category/technology.avif'
+export const sakikoBanner = '/images/animate/sakikoBanner.png'
+export const QSakiko = '/images/animate/Qsakiko.png'
+export const avatarAyanami = '/images/avatars/ayanami02.jpg'

@@ -1,0 +1,11 @@
+title,content,thumbnail,category_id,profile_id,slug,views,read_time
+"Asuka: 极简美学与红色视觉的碰撞","深入探讨如何在 UI 设计中运用高饱和度色彩而不引起视觉疲劳。红色作为最具冲击力的色彩之一，在明日香的角色设计中被运用得淋漓尽致。从配色理论到实际应用，本文将带你重新审视色彩的力量。","/images/category/business.avif",1,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,asuka-aesthetic-study,1024,7
+"NestJS 高级架构：从入门到实战","详解如何构建一个可扩展、易维护的现代 Node.js 后端系统。涵盖模块化设计、依赖注入、Guard 与 Interceptor 的最佳实践，以及如何与 Prisma、GraphQL 集成。","/images/category/technology.avif",9,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,nestjs-advanced-guide,2100,15
+"2026年：Web 开发进入零运行时时代","随着编译器技术的突破，我们正看到越来越多的框架转向完全的静态编译。硬件的性能红利正在消失，开发者开始重新审视代码的执行效率。这就是 Zero-Runtime 概念爆火的原因。","/images/category/technology.avif",9,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,web-dev-zero-runtime-2026,3200,8
+"TypeScript 类型体操完全指南","从基础的泛型约束到高级的条件类型、模板字面量类型，一步步带你掌握 TypeScript 类型系统的精髓。包含 20+ 实战练习题和详细解析。","/images/category/education.avif",3,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,typescript-type-gymnastics,4500,12
+"Tailwind CSS v4：CSS-first 的革命","Tailwind CSS v4 彻底改变了配置方式，从 JS 配置文件转向 CSS-first。本文详解新特性：@theme 指令、CSS 变量集成、性能提升 10 倍的 Oxide 引擎。","/images/category/technology.avif",9,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,tailwind-css-v4-revolution,1800,6
+"Supabase 实战：从零搭建全栈博客","手把手教你用 Supabase + Next.js 搭建一个完整的博客系统。涵盖认证、数据库设计、RLS 策略、Storage 文件上传、实时订阅等核心功能。","/images/category/education.avif",3,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,supabase-fullstack-blog,2800,20
+"React 19 新特性深度解析","React 19 带来了 Server Components、Actions、use() hook 等重磅更新。本文从原理到实践，帮你理解这些新特性如何改变前端开发范式。","/images/category/technology.avif",9,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,react-19-deep-dive,5600,10
+"数字游民的远程工作指南","如何在全球任何地方高效工作？从时区管理、异步协作工具到签证政策，这份指南覆盖了数字游民需要知道的一切。附带 10 个最佳远程工作城市推荐。","/images/category/travel.avif",10,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,digital-nomad-remote-guide,920,8
+"PostgreSQL 性能调优实战","数据库慢查询是后端性能的头号杀手。本文从 EXPLAIN ANALYZE 入手，教你识别和优化慢查询，涵盖索引策略、查询重写、连接池配置等实用技巧。","/images/category/technology.avif",9,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,postgresql-performance-tuning,3100,14
+"健康饮食：程序员的能量管理","长时间编码容易忽视饮食健康。本文从营养学角度出发，为程序员量身定制了一套饮食方案，帮助你保持专注力和精力，告别下午三点的困倦。","/images/category/nutrition.avif",8,3c5832f1-8bcd-4298-8cfd-2d3e5e07fd8b,healthy-eating-for-developers,760,5
